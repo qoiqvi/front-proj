@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Статья о эмоциональном выгорании, его признаках и способах восстановления">
+    <title>Эмоциональное выгорание: признаки и способы восстановления | Психо-Блог</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="index.html" class="logo">
+                    <svg class="logo__icon" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                        <path fill="currentColor" d="M12 3c-2.8 0-5 2.2-5 5 0 .3 0 .6.1.9C5.3 9.6 4 11.4 4 13.5c0 1.6.8 3 2 3.9-.4.7-.6 1.5-.6 2.3 0 2.5 1.9 4.6 4.4 4.9.3 1.9 2 3.4 4 3.4 1.2 0 2.3-.5 3-1.4.7.9 1.8 1.4 3 1.4 2 0 3.7-1.5 4-3.4 2.5-.3 4.4-2.4 4.4-4.9 0-.8-.2-1.6-.6-2.3 1.2-.9 2-2.3 2-3.9 0-2.1-1.3-3.9-3.1-4.6.1-.3.1-.6.1-.9 0-2.8-2.2-5-5-5-1.2 0-2.3.4-3.2 1.2-.5-.2-1.1-.2-1.6 0C14.3 3.4 13.2 3 12 3Z"/>
+                    </svg>
+                    <span class="logo__text">Психо-Блог</span>
+                </a>
+            </div>
+            <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+                <svg class="burger__icon burger__icon--open" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/>
+                </svg>
+                <svg class="burger__icon burger__icon--close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 5l14 14M19 5L5 19"/>
+                </svg>
+            </button>
+            <nav class="header__nav nav" id="primary-nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">Блог</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="index.html#about" class="nav__link">О нас</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="index.html#contact" class="nav__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+            <ol class="breadcrumb__list">
+                <li class="breadcrumb__item">
+                    <a href="index.html" class="breadcrumb__link">Блог</a>
+                </li>
+                <li class="breadcrumb__item">
+                    <span class="breadcrumb__current">Эмоциональное выгорание: признаки и способы восстановления</span>
+                </li>
+            </ol>
+        </nav>
+
+        <!-- Article Section -->
+        <article class="article">
+            <div class="article__container">
+                <!-- Article Header -->
+                <header class="article__header">
+                    <h1 class="article__title">Эмоциональное выгорание: признаки и способы восстановления</h1>
+                    <div class="article__meta">
+                        <div class="article__author-info">
+                            <img src="images/avatar-elena-60.png"
+                                 srcset="images/avatar-elena-60.png 60w, images/avatar-elena-150.png 150w"
+                                 sizes="60px"
+                                 alt="Фотография автора Елены Соколовой"
+                                 class="article__author-avatar"
+                                 width="60" height="60">
+                            <div class="article__author-details">
+                                <span class="article__author">Елена Соколова</span>
+                                <span class="article__author-title">Клинический психолог</span>
+                            </div>
+                        </div>
+                        <time class="article__date" datetime="2024-05-15">15 мая 2024</time>
+                    </div>
+                    <span class="article__category">Эмоции</span>
+                </header>
+
+                <!-- Featured Image -->
+                <figure class="article__figure">
+                    <picture>
+                        <source media="(min-width: 769px)" srcset="images/burnout-featured-1600.png">
+                        <source media="(min-width: 481px)" srcset="images/burnout-featured-1200.png">
+                        <img src="images/burnout-featured-600.png"
+                             alt="Иллюстрация к статье об эмоциональном выгорании"
+                             class="article__image"
+                             width="800" height="400"
+                             loading="lazy">
+                    </picture>
+                    <figcaption class="article__figcaption">Эмоциональное выгорание часто проявляется через физическое и психическое истощение</figcaption>
+                </figure>
+
+                <!-- Article Body -->
+                <section class="article__body">
+                    <!-- Introduction -->
+                    <p class="article__intro">Эмоциональное выгорание — это состояние физического, эмоционального и психического истощения, вызванное продолжительным стрессом. Оно часто встречается у людей, работающих в стрессовой среде, и может серьёзно влиять на качество жизни.</p>
+
+                    <!-- Section 1 -->
+                    <section class="article__section">
+                        <h2 class="article__heading">Что такое эмоциональное выгорание?</h2>
+                        <p>Эмоциональное выгорание (burnout) — это синдром, характеризующийся тремя основными компонентами:</p>
+                        <ul class="article__list">
+                            <li class="article__list-item"><strong>Эмоциональное истощение</strong> — чувство усталости и отсутствие эмоциональных ресурсов</li>
+                            <li class="article__list-item"><strong>Деперсонализация</strong> — отдаление от работы и людей, циничное отношение</li>
+                            <li class="article__list-item"><strong>Снижение личной эффективности</strong> — ощущение неудачи и снижение продуктивности</li>
+                        </ul>
+                    </section>
+
+                    <!-- Section 2 -->
+                    <section class="article__section">
+                        <h2 class="article__heading">Признаки и симптомы</h2>
+                        <p>Выгорание может проявляться по-разному у разных людей, но существуют общие признаки:</p>
+
+                        <h3 class="article__subheading">Физические симптомы:</h3>
+                        <ul class="article__list">
+                            <li class="article__list-item">Хроническая усталость и истощение</li>
+                            <li class="article__list-item">Нарушения сна и бессонница</li>
+                            <li class="article__list-item">Частые головные боли и мышечные боли</li>
+                            <li class="article__list-item">Снижение иммунитета и частые болезни</li>
+                        </ul>
+
+                        <h3 class="article__subheading">Эмоциональные и поведенческие симптомы:</h3>
+                        <ul class="article__list">
+                            <li class="article__list-item">Раздражительность и агрессивность</li>
+                            <li class="article__list-item">Апатия и безразличие к работе</li>
+                            <li class="article__list-item">Депрессивные настроения</li>
+                            <li class="article__list-item">Избегание социальных контактов</li>
+                            <li class="article__list-item">Снижение производительности</li>
+                        </ul>
+                    </section>
+
+                    <!-- Section 3 -->
+                    <section class="article__section">
+                        <h2 class="article__heading">Способы восстановления</h2>
+
+                        <div class="article__highlight">
+                            <h3 class="article__subheading">Короткосрочные меры:</h3>
+                            <ol class="article__list article__list--numbered">
+                                <li class="article__list-item"><strong>Отдых и восстановление сна</strong> — найдите время для полноценного отдыха и нормализуйте режим сна</li>
+                                <li class="article__list-item"><strong>Физическая активность</strong> — регулярные упражнения помогают снизить стресс и улучшить настроение</li>
+                                <li class="article__list-item"><strong>Здоровое питание</strong> — правильное питание обеспечивает организм необходимыми ресурсами</li>
+                                <li class="article__list-item"><strong>Релаксация</strong> — практикуйте медитацию, йогу или прогрессивное мышечное расслабление</li>
+                            </ol>
+                        </div>
+
+                        <h3 class="article__subheading">Долгосрочные стратегии:</h3>
+                        <ul class="article__list">
+                            <li class="article__list-item">Переоценка приоритетов и целей в работе</li>
+                            <li class="article__list-item">Улучшение границ между работой и личной жизнью</li>
+                            <li class="article__list-item">Развитие здоровых механизмов копинга</li>
+                            <li class="article__list-item">Профессиональная помощь психолога или терапевта</li>
+                        </ul>
+                    </section>
+
+                    <!-- Section 4 -->
+                    <section class="article__section">
+                        <h2 class="article__heading">Практические упражнения</h2>
+
+                        <article class="exercise">
+                            <h3 class="exercise__title">Упражнение 1: Техника 4-7-8 дыхания</h3>
+                            <p class="exercise__description">Эта простая техника дыхания помогает снизить уровень стресса и расслабиться за считанные минуты.</p>
+                            <ol class="exercise__steps">
+                                <li>Вдохните медленно на счет 4</li>
+                                <li>Задержите дыхание на счет 7</li>
+                                <li>Выдохните медленно на счет 8</li>
+                                <li>Повторите 4 раза</li>
+                            </ol>
+                        </article>
+
+                        <article class="exercise">
+                            <h3 class="exercise__title">Упражнение 2: Прогрессивное мышечное расслабление</h3>
+                            <p class="exercise__description">Напрягайте и расслабляйте различные группы мышц для снятия физического напряжения.</p>
+                            <ol class="exercise__steps">
+                                <li>Начните с пальцев ног, напрягите их на 5 секунд</li>
+                                <li>Расслабьте и переместитесь выше</li>
+                                <li>Продолжите до макушки головы</li>
+                                <li>Почувствуйте разницу между напряжением и расслаблением</li>
+                            </ol>
+                        </article>
+                    </section>
+
+                    <!-- Quote -->
+                    <blockquote class="article__quote">
+                        <p>Забота о себе — это не эгоизм. Это необходимость для поддержания физического и психического здоровья.</p>
+                        <footer class="article__quote-footer">— Элеонор Рузвельт</footer>
+                    </blockquote>
+
+                    <!-- Section 5 -->
+                    <section class="article__section">
+                        <h2 class="article__heading">Когда обратиться к профессионалу</h2>
+                        <p>Если вы испытываете стойкие симптомы выгорания и они мешают вашей повседневной жизни, рекомендуется обратиться к психологу или психиатру. Профессиональная помощь может включать:</p>
+                        <ul class="article__list">
+                            <li class="article__list-item">Когнитивно-поведенческую терапию</li>
+                            <li class="article__list-item">Индивидуальное консультирование</li>
+                            <li class="article__list-item">Групповую поддерживающую терапию</li>
+                            <li class="article__list-item">При необходимости — медикаментозное лечение</li>
+                        </ul>
+                    </section>
+
+                    <!-- Conclusion -->
+                    <section class="article__section">
+                        <h2 class="article__heading">Заключение</h2>
+                        <p>Эмоциональное выгорание — это серьёзное состояние, но оно поддаётся лечению и профилактике. Ключ к восстановлению — это признание проблемы и принятие мер по улучшению своего физического и психического здоровья. Помните, что забота о себе — это не привилегия, а необходимость.</p>
+                    </section>
+                </section>
+            </div>
+        </article>
+
+        <!-- Author Box -->
+        <section class="author-box">
+            <div class="author-box__container">
+                <div class="author-box__content">
+                    <img src="images/avatar-elena-100.png"
+                         srcset="images/avatar-elena-100.png 100w, images/avatar-elena-200.png 200w"
+                         sizes="100px"
+                         alt="Фотография Елены Соколовой"
+                         class="author-box__avatar"
+                         width="100" height="100">
+                    <div class="author-box__info">
+                        <h3 class="author-box__name">Елена Соколова</h3>
+                        <p class="author-box__bio">Клинический психолог с 10-летним опытом работы. Специализируется на лечении стресса, тревоги и эмоционального выгорания. Автор множества статей и исследований в области психического здоровья.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Articles -->
+        <section class="related-articles">
+            <div class="related-articles__container">
+                <h2 class="related-articles__title">Похожие статьи</h2>
+                <div class="related-articles__grid">
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/anxiety-800.png"
+                                 srcset="images/anxiety-400.png 400w, images/anxiety-800.png 800w, images/anxiety-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Тревога и управление страхами"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--stress">Стресс</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Как преодолеть тревогу и управлять своими страхами</a>
+                            </h3>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-05-10">10 мая 2024</time>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/meditation-800.png"
+                                 srcset="images/meditation-400.png 400w, images/meditation-800.png 800w, images/meditation-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Медитация и внимательность"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--development">Развитие</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Медитация и внимательность: путь к внутреннему спокойствию</a>
+                            </h3>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-04-20">20 апреля 2024</time>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Навигация</h3>
+                    <nav aria-label="Навигация в подвале сайта">
+                        <ul class="footer__list">
+                            <li><a href="index.html" class="footer__link">Блог</a></li>
+                            <li><a href="index.html#about" class="footer__link">О нас</a></li>
+                            <li><a href="index.html#contact" class="footer__link">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li><a href="mailto:info@psychoblog.com" class="footer__link">info@psychoblog.com</a></li>
+                        <li><a href="tel:+79999999999" class="footer__link">+7 (999) 999-99-99</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Подписка на рассылку</h3>
+                    <p class="footer__subscribe-text">Новые статьи о психологии — раз в неделю на почту.</p>
+                    <form class="footer__subscribe" action="#" method="post">
+                        <label for="subscribe-email" class="visually-hidden">Email для подписки</label>
+                        <input type="email" id="subscribe-email" name="email" class="footer__subscribe-input" placeholder="you@example.com" required>
+                        <button type="submit" class="footer__subscribe-btn" aria-label="Подписаться на рассылку">
+                            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M4 12h16M13 6l7 6-7 6"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Следите за нами</h3>
+                    <ul class="footer__list footer__list--inline">
+                        <li>
+                            <a href="#" class="footer__social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path fill="currentColor" d="M15 8.5h2.5V5.3c-.4-.06-1.9-.18-3.6-.18-3.6 0-6 2.2-6 6.2v3.2H4.5V18h3.4v10h3.9V18h3.3l.5-3.5h-3.8v-2.9c0-1 .3-1.7 1.8-1.7Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.8" fill="none"/>
+                                    <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8" fill="none"/>
+                                    <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__social-link" aria-label="VK">
+                                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path fill="currentColor" d="M12.9 17.4c-5.6 0-8.8-3.8-8.9-10.2h2.8c.1 4.7 2.1 6.6 3.7 7V7.2h2.6v4c1.6-.2 3.2-2 3.8-4h2.6c-.4 2.4-2.2 4.2-3.5 5 1.3.6 3.3 2.2 4.1 4.9h-2.9c-.6-1.9-2.1-3.4-4.1-3.6v3.6c-.4.1-.7.1-1.2.1Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Психо-Блог. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Блог о психологии и развитии личности. Статьи о эмоциях, стрессе и самопознании">
+    <title>Психо-Блог | Статьи о психологии и личном развитии</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="index.html" class="logo">
+                    <svg class="logo__icon" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                        <path fill="currentColor" d="M12 3c-2.8 0-5 2.2-5 5 0 .3 0 .6.1.9C5.3 9.6 4 11.4 4 13.5c0 1.6.8 3 2 3.9-.4.7-.6 1.5-.6 2.3 0 2.5 1.9 4.6 4.4 4.9.3 1.9 2 3.4 4 3.4 1.2 0 2.3-.5 3-1.4.7.9 1.8 1.4 3 1.4 2 0 3.7-1.5 4-3.4 2.5-.3 4.4-2.4 4.4-4.9 0-.8-.2-1.6-.6-2.3 1.2-.9 2-2.3 2-3.9 0-2.1-1.3-3.9-3.1-4.6.1-.3.1-.6.1-.9 0-2.8-2.2-5-5-5-1.2 0-2.3.4-3.2 1.2-.5-.2-1.1-.2-1.6 0C14.3 3.4 13.2 3 12 3Z"/>
+                    </svg>
+                    <span class="logo__text">Психо-Блог</span>
+                </a>
+            </div>
+            <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+                <svg class="burger__icon burger__icon--open" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/>
+                </svg>
+                <svg class="burger__icon burger__icon--close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 5l14 14M19 5L5 19"/>
+                </svg>
+            </button>
+            <nav class="header__nav nav" id="primary-nav">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link nav__link--active">Блог</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">О нас</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Контакты</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__container">
+                <h1 class="hero__title">Путешествие к себе</h1>
+                <p class="hero__subtitle">Исследуйте психологию, развивайте эмоциональный интеллект и находите гармонию</p>
+            </div>
+        </section>
+
+        <!-- Articles Section -->
+        <section class="articles">
+            <div class="articles__container">
+                <h2 class="articles__title">Наши статьи</h2>
+
+                <!-- Filters -->
+                <div class="filters">
+                    <button class="filters__btn filters__btn--active" aria-pressed="true">Все</button>
+                    <button class="filters__btn" aria-pressed="false">Эмоции</button>
+                    <button class="filters__btn" aria-pressed="false">Стресс</button>
+                    <button class="filters__btn" aria-pressed="false">Развитие</button>
+                </div>
+
+                <!-- Articles Grid -->
+                <div class="articles__grid">
+                    <!-- Article Card 1 -->
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/burnout-800.png"
+                                 srcset="images/burnout-400.png 400w, images/burnout-800.png 800w, images/burnout-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Эмоциональное выгорание"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--emotions">Эмоции</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Эмоциональное выгорание: признаки и способы восстановления</a>
+                            </h3>
+                            <p class="article-card__description">Узнайте о признаках эмоционального выгорания и эффективных методах восстановления физического и психического здоровья.</p>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-05-15">15 мая 2024</time>
+                                <span class="article-card__author">Елена Соколова</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 2 -->
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/anxiety-800.png"
+                                 srcset="images/anxiety-400.png 400w, images/anxiety-800.png 800w, images/anxiety-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Тревога и управление страхами"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--stress">Стресс</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Как преодолеть тревогу и управлять своими страхами</a>
+                            </h3>
+                            <p class="article-card__description">Практические техники и упражнения для управления тревожностью и развития стойкости к стрессовым ситуациям.</p>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-05-10">10 мая 2024</time>
+                                <span class="article-card__author">Иван Петров</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 3 -->
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/eq-800.png"
+                                 srcset="images/eq-400.png 400w, images/eq-800.png 800w, images/eq-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Эмоциональный интеллект"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--development">Развитие</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Развитие эмоционального интеллекта: пошаговое руководство</a>
+                            </h3>
+                            <p class="article-card__description">Научитесь распознавать свои эмоции, понимать других людей и применять эмоциональный интеллект в повседневной жизни.</p>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-05-05">5 мая 2024</time>
+                                <span class="article-card__author">Мария Лосева</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 4 -->
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/selfesteem-800.png"
+                                 srcset="images/selfesteem-400.png 400w, images/selfesteem-800.png 800w, images/selfesteem-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Самоуважение и уверенность"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--development">Развитие</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Как повысить самоуважение и укрепить уверенность в себе</a>
+                            </h3>
+                            <p class="article-card__description">Методы и практики для повышения самооценки, преодоления самокритики и развития здоровой уверенности.</p>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-04-28">28 апреля 2024</time>
+                                <span class="article-card__author">Дмитрий Волков</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 5 -->
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/meditation-800.png"
+                                 srcset="images/meditation-400.png 400w, images/meditation-800.png 800w, images/meditation-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Медитация и внимательность"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--development">Развитие</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Медитация и внимательность: путь к внутреннему спокойствию</a>
+                            </h3>
+                            <p class="article-card__description">Изучите техники медитации и осознанности, которые помогут снизить стресс и улучшить качество жизни.</p>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-04-20">20 апреля 2024</time>
+                                <span class="article-card__author">Анна Морозова</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 6 -->
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/positive-800.png"
+                                 srcset="images/positive-400.png 400w, images/positive-800.png 800w, images/positive-1200.png 1200w"
+                                 sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 400px"
+                                 alt="Позитивная психология"
+                                 class="article-card__image"
+                                 width="400" height="300"
+                                 loading="lazy">
+                            <span class="article-card__category article-card__category--emotions">Эмоции</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">
+                                <a href="article.html" class="article-card__link">Позитивная психология: практики для счастья и благополучия</a>
+                            </h3>
+                            <p class="article-card__description">Принципы позитивной психологии и проверенные практики для увеличения уровня счастья и жизненного удовлетворения.</p>
+                            <div class="article-card__meta">
+                                <time class="article-card__date" datetime="2024-04-15">15 апреля 2024</time>
+                                <span class="article-card__author">Ольга Сафина</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="articles__footer">
+                    <button class="btn btn--primary">Загрузить ещё статьи</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about__container">
+                <h2 class="about__title">О блоге</h2>
+                <p class="about__text">Добро пожаловать на наш блог о психологии! Здесь вы найдёте статьи о развитии личности, управлении эмоциями, преодолении стресса и достижении психологического благополучия.</p>
+                <p class="about__text">Наша миссия — помочь людям лучше понять себя и других, развить эмоциональный интеллект и улучшить качество жизни.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Навигация</h3>
+                    <nav aria-label="Навигация в подвале сайта">
+                        <ul class="footer__list">
+                            <li><a href="index.html" class="footer__link">Блог</a></li>
+                            <li><a href="#about" class="footer__link">О нас</a></li>
+                            <li><a href="#contact" class="footer__link">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li><a href="mailto:info@psychoblog.com" class="footer__link">info@psychoblog.com</a></li>
+                        <li><a href="tel:+79999999999" class="footer__link">+7 (999) 999-99-99</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Подписка на рассылку</h3>
+                    <p class="footer__subscribe-text">Новые статьи о психологии — раз в неделю на почту.</p>
+                    <form class="footer__subscribe" action="#" method="post">
+                        <label for="subscribe-email" class="visually-hidden">Email для подписки</label>
+                        <input type="email" id="subscribe-email" name="email" class="footer__subscribe-input" placeholder="you@example.com" required>
+                        <button type="submit" class="footer__subscribe-btn" aria-label="Подписаться на рассылку">
+                            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M4 12h16M13 6l7 6-7 6"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+                <div class="footer__section">
+                    <h3 class="footer__title">Следите за нами</h3>
+                    <ul class="footer__list footer__list--inline">
+                        <li>
+                            <a href="#" class="footer__social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path fill="currentColor" d="M15 8.5h2.5V5.3c-.4-.06-1.9-.18-3.6-.18-3.6 0-6 2.2-6 6.2v3.2H4.5V18h3.4v10h3.9V18h3.3l.5-3.5h-3.8v-2.9c0-1 .3-1.7 1.8-1.7Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.8" fill="none"/>
+                                    <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8" fill="none"/>
+                                    <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="footer__social-link" aria-label="VK">
+                                <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path fill="currentColor" d="M12.9 17.4c-5.6 0-8.8-3.8-8.9-10.2h2.8c.1 4.7 2.1 6.6 3.7 7V7.2h2.6v4c1.6-.2 3.2-2 3.8-4h2.6c-.4 2.4-2.2 4.2-3.5 5 1.3.6 3.3 2.2 4.1 4.9h-2.9c-.6-1.9-2.1-3.4-4.1-3.6v3.6c-.4.1-.7.1-1.2.1Z"/>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Психо-Блог. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
